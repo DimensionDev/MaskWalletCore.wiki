@@ -1,0 +1,1 @@
+Welcome to visit the MaskWalletCore wiki page!
