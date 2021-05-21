@@ -1,0 +1,1 @@
+MaskWalletCore is the all-in-one core library of the wallet feature of all Mask Network apps. It implements the low-level cryptographic wallet functionality for multiple blockchains (only Ethereum supported for now).
