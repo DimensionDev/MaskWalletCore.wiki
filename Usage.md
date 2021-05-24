@@ -1,6 +1,8 @@
 # Usage
 All the features of MaskWalletCore are provided through the `request` function. `Request` function receives Protobuf encoded messages and returns Protobuf encoded responses.
 
+All .proto files are located in `chain-common/proto` directory.
+
 # Common Structure
 ## Enum
 
